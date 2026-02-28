@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Class Schedule and Booking | Fuzzylogy Gym</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19f061",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-6 lg:px-20 py-4">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-3">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined text-2xl font-bold">bolt</span>
+</div>
+<h1 class="text-xl font-black tracking-tight uppercase">Fuzzylogy</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold text-primary border-b-2 border-primary pb-1" href="#">Classes</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Workouts</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Membership</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800 border-none rounded-full text-sm w-64 focus:ring-2 focus:ring-primary/50" placeholder="Search classes..." type="text"/>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full font-bold text-sm bg-primary text-background-dark hover:brightness-110 transition-all">
+                    Login
+                </button>
+<div class="size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden border-2 border-primary/20">
+<img class="w-full h-full object-cover" data-alt="User profile avatar placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAGsHHEmrFEf_LcQoG6UCvbHN9bsC5TU-0i-In6dtqroXWzlXndXE8G31iK4fU9K-e2DAf-ah3O9fPI7wSAHL2jL2vUDwvpdCXX875kB3CPW2eSSvxyjvXrzfGC4TVb09yQ63yRrHZCxOdym4Pw-wtXwpH1KZB3ybouIeBg-k5Pp3MpbXIBL-d-Jg8n6vo3Omq2KVr5dGuQoS3194VrKugagMLYygw5ccWjLhbzyCw0-VrLMCJfByTQBkgmZiNaArM2AMFuLL5Z3M"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto w-full px-6 lg:px-20 py-10">
+<!-- Hero & Location Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
+<div class="space-y-2">
+<h2 class="text-5xl font-black tracking-tighter">Class Schedule</h2>
+<p class="text-slate-500 dark:text-slate-400 text-lg">Book your next high-energy workout session</p>
+</div>
+<div class="flex items-center gap-3 bg-white dark:bg-slate-800 p-2 pl-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-slate-400">Your Studio</span>
+<span class="text-sm font-bold">San Francisco, Downtown</span>
+</div>
+<button class="p-2 bg-slate-100 dark:bg-slate-700 rounded-lg hover:bg-primary/10 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">location_on</span>
+</button>
+</div>
+</div>
+<!-- Filters & Tabs -->
+<div class="flex flex-col gap-8 mb-10">
+<!-- Categories -->
+<div class="flex overflow-x-auto gap-4 pb-2 scrollbar-hide">
+<button class="px-8 py-3 rounded-full bg-slate-900 text-white dark:bg-primary dark:text-background-dark font-bold text-sm whitespace-nowrap shadow-lg">All Classes</button>
+<button class="px-8 py-3 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-bold text-sm whitespace-nowrap hover:border-primary transition-colors">Dance</button>
+<button class="px-8 py-3 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-bold text-sm whitespace-nowrap hover:border-primary transition-colors">Combat</button>
+<button class="px-8 py-3 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-bold text-sm whitespace-nowrap hover:border-primary transition-colors">HRX Strength</button>
+<button class="px-8 py-3 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-bold text-sm whitespace-nowrap hover:border-primary transition-colors">Yoga</button>
+<button class="px-8 py-3 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-bold text-sm whitespace-nowrap hover:border-primary transition-colors">Pilates</button>
+</div>
+<!-- Detailed Filters -->
+<div class="flex flex-wrap gap-3 items-center">
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-700">
+                    Time of Day <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-700">
+                    Trainer <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-700">
+                    Intensity <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<div class="h-6 w-px bg-slate-200 dark:bg-slate-700 mx-2"></div>
+<button class="text-sm font-bold text-primary hover:underline">Clear all filters</button>
+</div>
+</div>
+<!-- Class Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Class Card 1 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Group fitness class high energy dancing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCeone6r2NoHFMTmwCbeU3EpCvVKj6bfPPKaTKq24svq6eil58AABd5CtE093mL0qNpCN3pUvQX-a6R6rdhBqdBnESZeYJCkyuy9WZYkAnaMfapmVaIy8OdZivxkeRm7kQYG4gX8cuXgKziv2GmVvTeq_V3UCQ6eAh2E4eHFO3TuGnFqDCcpevs0gZbIB7IEu19xaM-4fP3nW21Ga9VM5kNlXdzmmVoMtCl-4mAdvdTHtuUGzX1fiaZpS1lF_FWbWFcsb6j_lxIic"/>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 bg-primary text-background-dark text-[10px] font-black uppercase rounded-full">Medium Intensity</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-[10px] font-black uppercase rounded-full">Dance</span>
+</div>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-white text-lg font-bold">Zumba Fitness</p>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-medium">06:00 AM • 50 mins</span>
+</div>
+<div class="text-xs font-bold px-2 py-1 bg-orange-100 text-orange-600 rounded">8 spots left</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Trainer profile photo headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqT5OpkKEvjwAnf_mYLH7XmtSpeuKXc8jmEqtX8FqaRkRPlFn93PULRrPNzAvCSELiuwAygHHMecxMhJFRwlRyvefYUsMuLFY5oOymsdRxoIfDZ0-PNZr9BV-8hUzDk_V8LRAqof-HluZSAfSRbWa7DBAjxJp0MdhyNFhmS4Ocm1_wVfW4Qq4D4xARFfyEdq6tFlqRq1tzWuKJOyqGLOawzN2kqsMpRHRMBUVZP612QVc2CMWW9tv8Tcc8ycxI_rTlsgTMucxROik"/>
+</div>
+<span class="text-sm font-semibold">Sarah J.</span>
+</div>
+<button class="px-6 py-2 bg-primary text-background-dark rounded-lg font-bold text-sm shadow-md hover:shadow-primary/20 transition-all">Book</button>
+</div>
+</div>
+</div>
+<!-- Class Card 2 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Boxing training session high intensity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIE0B8cYK1vMrp0zfekZvn_JvYeDW_CP4TTodqPW6uiodDoL30KG_epwf-zbY5Le3mpAAGcnF_nW5d-hmpArptFg9k-6GX13_D03r9w92m4BrMCSes_eZKqXNslFqWkqmPrdUTbmvDGGIcbWBvjUYs9B_2mbX-vrEmTOmeqh9BVGejW-pOU4YtVuy1YP1DphZNTU-RuRsb7vZh9FWeDGal6m222pb9j7Pb5FytdpH-wy2U8ylhPDz7xj95fv0Rnv1HkZdac2y6Xjo"/>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 bg-red-500 text-white text-[10px] font-black uppercase rounded-full">High Intensity</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-[10px] font-black uppercase rounded-full">Combat</span>
+</div>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-white text-lg font-bold">Boxing Essentials</p>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-medium">07:30 AM • 45 mins</span>
+</div>
+<div class="text-xs font-bold px-2 py-1 bg-orange-100 text-orange-600 rounded">12 spots left</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Trainer profile photo headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfmVLphWvDhyN-IgAl8GhQKOnxp4OJrU6lhMlLHiXA0DC5H6EZjlYoZm3cLnPSOrF2EZdRCYR0ZlZAg1BHgQxYlqB4gVnGcxWf7dJzermteGIIV0ijXYMy-vQK9cn7sbAG1mxZ9sd462ck19zCZuiToHZyVtT3uaWr2Kw7UWCpqT67o4Ljbt6Jcvtm5hAcyjYT_LOheNphywBPGo57TLGqzGF0b8_PWYRTl16u4QkV8HRzFgX0JlfDwpw78rmj7hJjetE3a1DswFQ"/>
+</div>
+<span class="text-sm font-semibold">Mike Chen</span>
+</div>
+<button class="px-6 py-2 bg-primary text-background-dark rounded-lg font-bold text-sm shadow-md hover:shadow-primary/20 transition-all">Book</button>
+</div>
+</div>
+</div>
+<!-- Class Card 3 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Weight lifting strength training class" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSIPDpD9Q3izkHfb7zFFvlJVlEKAXT7hQ4JSlSF1ybmj2g7MySCmZm4qN0vuX7hZj_iL8kUKPUGDfp6LVRkxN2zWdM1QSOY1gCBRTXMfhf7HxmCx9iyIciCuGn7gN3ggIgcxhQ3v3vhggY-ShxPUMl_5zHNSZQgG8dQONH0CJA7lhtnU_vpD3PHQPadMF1HYfKGrK2R4cbU1OyYj4e-a04tp7XZiMNX5or45Oqh5bcro-H4S-zJbI7cuipUT5tY1I5vS9xWk3xdWI"/>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 bg-red-500 text-white text-[10px] font-black uppercase rounded-full">High Intensity</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-[10px] font-black uppercase rounded-full">HRX Strength</span>
+</div>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-white text-lg font-bold">HRX Full Body</p>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-medium">09:00 AM • 55 mins</span>
+</div>
+<div class="text-xs font-bold px-2 py-1 bg-red-100 text-red-600 rounded">Waitlist Only</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Trainer profile photo headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQA-xl3kG18Y2GrvUQTczogfbL_KlhKF7sKkPOVHeaxEoimOyP5QOMf8oHcMv7RpHe0d71YCaMpOrG6QuFf8f1JWytR8IbYua2e5m3UHeXGMSnGue74i7h-ZBAKGvgsUc187zJbYr53iHG4_dBEK5xFdbMh30jie3smmRPg_GuTZb_lk3nPCldyHxtIZ2hnNtX7Z96nSsd09JmXDuhAgHt07J1vsole2_dkUyZ2yU_RKmfmn3hpXt_mgqtViPYWKQm1-e6c3JcMSQ"/>
+</div>
+<span class="text-sm font-semibold">Alex Rivera</span>
+</div>
+<button class="px-6 py-2 bg-slate-200 dark:bg-slate-700 text-slate-500 rounded-lg font-bold text-sm cursor-not-allowed">Full</button>
+</div>
+</div>
+</div>
+<!-- Class Card 4 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Low intensity yoga session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCat08bSawXkn9R45KHa-wH9tlK9r8w8rBytvGW-WcGqSdSjRjQYHjZfZfYI_68MjZzeQnaSZ7o_qrShPphI59WbMkwvVbJSf6l4i1aVdaDE0iDPvd8dgxU7WpOg0ubTzdmOacz4xupyFdjAyukzfNcIEzC1f_ZsSCe9w80A1Wm2vTbPdU7xhLUDaiIr-Dbu1EFdvfJERK2Wh-oeVYI2IYj6yo7pQ8Awl5iMIPKS-CwQNi0dAch-p62uKsFZYbRvZVWuQS-xcslsQk"/>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 bg-primary/40 text-background-dark text-[10px] font-black uppercase rounded-full">Low Intensity</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-[10px] font-black uppercase rounded-full">Yoga</span>
+</div>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-white text-lg font-bold">Flow &amp; Reset</p>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-medium">05:30 PM • 60 mins</span>
+</div>
+<div class="text-xs font-bold px-2 py-1 bg-green-100 text-green-600 rounded">15 spots left</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Trainer profile photo headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUPzorzcgMLh-ardOcF05zz2gVI--defjgoBXgWyi0L1gR3MgtGkjX_8v-BRfciMX6jbY3hlxhHtya6PAjJGhkInzlUjhDm7LON8HGf-Q3Bws05thaAxFJkHo4Q3FgwMJ2O6dp1PRhHOljWnoj9qRiuRMhx03XEfb_ZfuolYpHy_3zL-MJ9Z_be_fo-m8YowuDe_BCwQSsuynqQ4g4efSkle4uOjPHUyKwrnJnBFwHMFruhT5HAqsU9r6mOG6LV_92iN0TF9eoNls"/>
+</div>
+<span class="text-sm font-semibold">Elena W.</span>
+</div>
+<button class="px-6 py-2 bg-primary text-background-dark rounded-lg font-bold text-sm shadow-md hover:shadow-primary/20 transition-all">Book</button>
+</div>
+</div>
+</div>
+<!-- Class Card 5 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Muay thai training intense workout" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTCBdpVg4Hnyq6oTlr9kqo5PXxp3ueK3APjRvomxt4xFQp_LG0RnjgeCki1SAEjwxKvAPeR-fQzJAVA6FNl5RM0GjLq7ppJa5d688WggLTjfrQtUt9lt85gJ_PDrwL1oe-LdXspgKCMiiieJM4WGQXgpeasj8v7quP0-1O8iDPp-Q2y4B0DuSEdb0syt1jhlyvIoILgAe06tImf8Zzv7RGnd9woOmE3ZqnxNQt3gEy4lUz5FSjF88yEBI56QVki0bVTLaHDJ8eiyk"/>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 bg-black text-primary text-[10px] font-black uppercase rounded-full">Extreme Intensity</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-[10px] font-black uppercase rounded-full">Combat</span>
+</div>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-white text-lg font-bold">Muay Thai Advanced</p>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-medium">06:45 PM • 60 mins</span>
+</div>
+<div class="text-xs font-bold px-2 py-1 bg-red-100 text-red-600 rounded">3 spots left</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Trainer profile photo headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjCdN2k2sPFHW1odFr0dpXohpbT-LnhjSWaJrVw_HOHjyf0_NlASQ3y49v5vZMXMx868KRoFuL2Ghb7Ehr4JTR-Phd9pdSEShVO1pqlZQIiFPs-57TdAqB_XMxTUMrP30bQS2G_aQ3K56PtBQJztgBxbDH9lzz5NwQI08FHJhm7KKXibJ5lzI5pVq3hHFib7aqyLw9rJCwzQWQmyFMAJuVHkIx9ELEKoRHjRoz84oC9-sCVmWXqzXweZPuw_jCnkXykKVIitVB9Q8"/>
+</div>
+<span class="text-sm font-semibold">David K.</span>
+</div>
+<button class="px-6 py-2 bg-primary text-background-dark rounded-lg font-bold text-sm shadow-md hover:shadow-primary/20 transition-all">Book</button>
+</div>
+</div>
+</div>
+<!-- Class Card 6 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Bollywood dance fitness session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWSBp07wBkl0A7O-Qt4XKSWc207Tr9lRaHAnbW4cvLMxmw0A46g7yc3wm1JqPTtwGd-JwtVjP9h9hWPHQSN8wZR6KvfGvKSFTixasABnZZPzD321XuHm1Tuz0yr732y2MPEcP9INydM9XYgKVP58gzfsCjIifILfQMzIs_Jq9U8pJ1JsxagvBYk072T8fhCBt9fCC4bwG6sXwrtJk4c6oGL6TLg-GerNDhlZCKXPRGamAa9bgdKxDeYEuYPEAYVWR5Sfj-CiQ-TaY"/>
+<div class="absolute top-4 left-4 z-20 flex gap-2">
+<span class="px-3 py-1 bg-primary text-background-dark text-[10px] font-black uppercase rounded-full">Medium Intensity</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-[10px] font-black uppercase rounded-full">Dance</span>
+</div>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-white text-lg font-bold">Bollywood Jam</p>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-medium">08:00 PM • 45 mins</span>
+</div>
+<div class="text-xs font-bold px-2 py-1 bg-green-100 text-green-600 rounded">10 spots left</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Trainer profile photo headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzSQJS7U9Uk_QYg41cHMFGikDHxdtyLR-G_mXnMBXpPfFlJqKaEUk8qiJW047BuWSr_ancPUszNFYmuqB-5F6ps64xYtn9YDkdqLd33ykV307PTvHp1teK2ka6e30YmbCyvDFinZdWpq4FNVLukKw0Reky-GajOtpoIY2qtBQQZXmkAuvQqZQhO7NBxTJw7kGnOFQDOZXWwyT6mbsks2uCnu5xgYzHt_-Y6KbQBRjfvN3BaRebfb4Td96R_P-Omv3toSexa2f-078"/>
+</div>
+<span class="text-sm font-semibold">Rohan P.</span>
+</div>
+<button class="px-6 py-2 bg-primary text-background-dark rounded-lg font-bold text-sm shadow-md hover:shadow-primary/20 transition-all">Book</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination or Load More -->
+<div class="mt-16 flex justify-center">
+<button class="px-10 py-4 border-2 border-slate-200 dark:border-slate-800 rounded-full font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                View All Classes
+            </button>
+</div>
+</main>
+<!-- Map Preview Section -->
+<section class="mt-20 px-6 lg:px-20 py-20 bg-slate-100 dark:bg-slate-900">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<h3 class="text-4xl font-black">Find us in your city</h3>
+<p class="text-slate-500 dark:text-slate-400">With over 12 locations in San Francisco alone, you're never more than 10 minutes away from your next fitness goal.</p>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl">
+<span class="material-symbols-outlined text-primary">verified</span>
+<div>
+<p class="font-bold">Premium Equipment</p>
+<p class="text-sm text-slate-500">World-class machines and spaces</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl">
+<span class="material-symbols-outlined text-primary">verified</span>
+<div>
+<p class="font-bold">Expert Coaches</p>
+<p class="text-sm text-slate-500">Certified professional trainers</p>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-3xl overflow-hidden h-[400px] shadow-2xl relative">
+<img class="w-full h-full object-cover" data-alt="Map of San Francisco with gym locations highlighted" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWWgUVoSlDzKtnuNKIp3a_Wj-aLwor9-uPeMczPPhiWelRhE2u-4LponZTbHT0ZVmv4Q-byiBPW0AvSOwLN1N5VaRRNnayZRCPGOWYy5tI0pgSirMo1IAaqIob4_wplCDbvDjIFc1b0CMBM-MpVSWGE1EjDo4SI4gdhEGEpaAT1BwBw63AjNPZJ8o7reVh-wQLhO0IscUdc60lRHCRZpZ_AISuML9JZv1lMIxG7NA2vcGwrbjrg2xPbGFG6VrcI_DtexzNpg1ap7k"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+<div class="absolute bottom-6 left-6 bg-white dark:bg-slate-900 p-4 rounded-xl shadow-lg border border-primary/20">
+<p class="font-bold">Fuzzylogy HQ</p>
+<p class="text-sm text-slate-500">221B Market St, San Francisco</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 py-12 px-6 lg:px-20">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="size-6 bg-primary rounded flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">bolt</span>
+</div>
+<span class="text-sm font-black uppercase tracking-widest">Fuzzylogy Gym</span>
+</div>
+<div class="flex gap-8 text-sm font-medium text-slate-500 dark:text-slate-400">
+<a class="hover:text-primary" href="#">Support</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Contact</a>
+</div>
+<div class="flex gap-4">
+<div class="size-8 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-lg">public</span>
+</div>
+<div class="size-8 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-lg">share</span>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-8 pt-8 border-t border-slate-100 dark:border-slate-900 text-center">
+<p class="text-xs text-slate-400">© 2024 Fuzzylogy Gym. All rights reserved. High energy workouts for the modern lifestyle.</p>
+</div>
+</footer>
+</div>
+</body></html>

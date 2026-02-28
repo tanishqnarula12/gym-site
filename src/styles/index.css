@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@source "../../index.html";
+@source "../**/*.{js,ts,jsx,tsx}";
+
+@theme {
+    --color-primary: #19f061;
+    --color-background-light: #f6f8f6;
+    --color-background-dark: #0a0f0b;
+    --color-neutral-dark: #162018;
+    --color-glass-bg: rgba(255, 255, 255, 0.03);
+    --color-glass-border: rgba(255, 255, 255, 0.08);
+
+    --font-display: "Lexend", sans-serif;
+
+    --radius-DEFAULT: 0.25rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-full: 9999px;
+}
+
+:root {
+    --primary-glow: rgba(25, 240, 97, 0.4);
+    --glass-blur: blur(12px);
+    --luxury-gradient: linear-gradient(135deg, #0a0f0b 0%, #162018 100%);
+}
+
+@layer base {
+    body {
+        @apply bg-background-dark font-display text-slate-100;
+        scroll-behavior: smooth;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-primary text-background-dark px-8 py-3 rounded-xl font-black uppercase tracking-wider transition-all duration-300 hover:scale-105 active:scale-95 shadow-[0_0_15px_var(--primary-glow)] hover:shadow-[0_0_25px_var(--primary-glow)] flex items-center justify-center gap-2;
+    }
+
+    .btn-outline {
+        @apply border-2 border-white/20 bg-white/5 backdrop-blur-md px-8 py-3 rounded-xl font-bold text-white transition-all duration-300 hover:bg-white/10 hover:border-white/40 flex items-center justify-center gap-2;
+    }
+
+    .glass-card {
+        @apply bg-glass-bg backdrop-blur-[12px] border border-glass-border rounded-2xl p-6 shadow-2xl;
+    }
+
+    .luxury-card {
+        @apply relative overflow-hidden rounded-3xl bg-neutral-dark border border-white/5 hover:border-primary/30 transition-all duration-500;
+    }
+
+    .text-glow {
+        text-shadow: 0 0 10px var(--primary-glow);
+    }
+
+    .section-padding {
+        @apply py-20 px-6 md:px-20;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0f0b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #19f061;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #15d154;
+}
+
+/* GSAP Animations Utility Classes (Hidden by default) */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+}

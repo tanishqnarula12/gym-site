@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Membership Plans and Pricing | Fuzzylogy Gym</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19f061",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-6 md:px-20 py-4 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-50">
+<div class="flex items-center gap-3">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined font-bold">exercise</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-extrabold leading-tight tracking-tight">Fuzzylogy Gym</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-10">
+<nav class="flex items-center gap-8">
+<a class="text-slate-700 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Workouts</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Centers</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary" href="#">Membership</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">About Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-full h-10 px-6 bg-primary text-background-dark text-sm font-bold tracking-wide hover:opacity-90 transition-opacity">
+<span>Login</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User profile avatar icon placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCm7-6GgPpmeJdZXRIylaSiMjU9SbooWcoEHSc1HSLOrHrWXj1pQThWB2eTtWtpUbZbRrHtXIlsmbJ2zzXMOQDmrTdzuATPOYMRdmDUkRAtcL6oRyOoLzKX3Xbn0mMfXspuPd9Yq2pS4aa9aXDTHIsA6uorAiBdmMgQWKSChq6VCvGFdWzK5cryBTG1Y4g_f-zT2_lcp2wKg0j6sKXZG_uyNlqBe7ti_gv6OsNNATnqtnGgyPxZAW21i7kxgsM9KRWIsSeCN2ybWeI");'></div>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex flex-1 flex-col items-center py-12 px-6">
+<div class="max-w-[1200px] w-full">
+<!-- Hero Section -->
+<div class="flex flex-col items-center text-center gap-4 mb-16">
+<span class="bg-primary/10 text-primary px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">Premium Memberships</span>
+<h1 class="text-slate-900 dark:text-slate-100 text-5xl md:text-6xl font-black leading-tight tracking-tighter">Fuzzylogy Packs</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl font-medium">Elevate your fitness journey with plans designed for real results. Choose the experience that fuels your lifestyle.</p>
+</div>
+<!-- Pricing Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<!-- Starter Plan -->
+<div class="flex flex-col gap-8 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl p-8 hover:border-primary/50 transition-all shadow-sm">
+<div class="flex flex-col gap-2">
+<span class="text-slate-500 dark:text-slate-400 font-bold text-xs uppercase tracking-widest">The Basics</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-2xl font-extrabold">Starter</h3>
+<div class="flex items-baseline gap-1 mt-4">
+<span class="text-slate-900 dark:text-slate-100 text-5xl font-black tracking-tighter">$29</span>
+<span class="text-slate-500 dark:text-slate-400 text-lg font-semibold">/mo</span>
+</div>
+</div>
+<button class="w-full flex cursor-pointer items-center justify-center rounded-xl h-12 px-6 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                            Get Started
+                        </button>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                Access to 1 home center
+                            </div>
+<div class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                2 Group classes per week
+                            </div>
+<div class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                Standard gym equipment
+                            </div>
+<div class="flex items-center gap-3 text-sm text-slate-400 line-through">
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-700 text-xl">cancel</span>
+                                At-home workout library
+                            </div>
+</div>
+</div>
+<!-- Pro Plan -->
+<div class="relative flex flex-col gap-8 rounded-xl border-2 border-primary bg-white dark:bg-slate-900 p-8 shadow-2xl scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-background-dark text-xs font-black px-4 py-1.5 rounded-full uppercase tracking-widest">
+                            Most Popular
+                        </div>
+<div class="flex flex-col gap-2">
+<span class="text-slate-500 dark:text-slate-400 font-bold text-xs uppercase tracking-widest">Advanced</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-2xl font-extrabold">Pro</h3>
+<div class="flex items-baseline gap-1 mt-4">
+<span class="text-slate-900 dark:text-slate-100 text-5xl font-black tracking-tighter">$59</span>
+<span class="text-slate-500 dark:text-slate-400 text-lg font-semibold">/mo</span>
+</div>
+</div>
+<button class="w-full flex cursor-pointer items-center justify-center rounded-xl h-12 px-6 bg-primary text-background-dark text-sm font-bold shadow-lg shadow-primary/20 hover:opacity-90 transition-opacity">
+                            Go Pro
+                        </button>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 text-sm font-semibold text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-primary text-xl font-bold">check_circle</span>
+                                Unlimited group classes
+                            </div>
+<div class="flex items-center gap-3 text-sm font-semibold text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-primary text-xl font-bold">check_circle</span>
+                                Access to all centers
+                            </div>
+<div class="flex items-center gap-3 text-sm font-semibold text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-primary text-xl font-bold">check_circle</span>
+                                At-home workout library
+                            </div>
+<div class="flex items-center gap-3 text-sm font-semibold text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-primary text-xl font-bold">check_circle</span>
+                                Shower &amp; locker facility
+                            </div>
+</div>
+</div>
+<!-- Elite Plan -->
+<div class="flex flex-col gap-8 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-900 text-white p-8 hover:border-primary/50 transition-all shadow-sm relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-50"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-2">
+<span class="text-primary font-bold text-xs uppercase tracking-widest">All-Inclusive</span>
+<span class="bg-primary/20 text-primary border border-primary/30 px-2 py-0.5 rounded text-[10px] font-bold">BEST VALUE</span>
+</div>
+<h3 class="text-2xl font-extrabold">Elite</h3>
+<div class="flex items-baseline gap-1 mt-4">
+<span class="text-5xl font-black tracking-tighter">$99</span>
+<span class="text-slate-400 text-lg font-semibold">/mo</span>
+</div>
+</div>
+<button class="relative z-10 w-full flex cursor-pointer items-center justify-center rounded-xl h-12 px-6 bg-white text-slate-900 text-sm font-bold hover:bg-slate-100 transition-colors">
+                            Join Elite
+                        </button>
+<div class="relative z-10 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+                                Everything in Pro
+                            </div>
+<div class="flex items-center gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+                                2 Personal training sessions
+                            </div>
+<div class="flex items-center gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+                                Priority class booking
+                            </div>
+<div class="flex items-center gap-3 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+                                Monthly nutrition consult
+                            </div>
+</div>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="max-w-3xl mx-auto mb-20">
+<h2 class="text-slate-900 dark:text-slate-100 text-3xl font-bold mb-8 text-center">Frequently Asked Questions</h2>
+<div class="flex flex-col gap-4">
+<details class="group rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-4" open="">
+<summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-slate-900 dark:text-slate-100 list-none">
+<span>Can I cancel my membership anytime?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 dark:text-slate-400 leading-relaxed text-sm">
+                                Yes, you can cancel your subscription at any time through your account settings or mobile app. There are no hidden cancellation fees, and your access will remain active until the end of the current billing cycle.
+                            </div>
+</details>
+<details class="group rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-4">
+<summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-slate-900 dark:text-slate-100 list-none">
+<span>Do you offer a free trial?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 dark:text-slate-400 leading-relaxed text-sm">
+                                Absolutely! We offer a 7-day complimentary trial pass for all new members. This includes access to gym equipment and two group workout sessions so you can experience Fuzzylogy before committing.
+                            </div>
+</details>
+<details class="group rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-4">
+<summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-slate-900 dark:text-slate-100 list-none">
+<span>Can I switch between plans later?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 dark:text-slate-400 leading-relaxed text-sm">
+                                Yes, you can upgrade your plan instantly. Downgrades will take effect from the next billing cycle.
+                            </div>
+</details>
+<details class="group rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-4">
+<summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-slate-900 dark:text-slate-100 list-none">
+<span>Are there any hidden charges?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-slate-600 dark:text-slate-400 leading-relaxed text-sm">
+                                No hidden fees. The price you see includes all taxes. Personal locker rental and personal training beyond what's included in Elite are the only optional extras.
+                            </div>
+</details>
+</div>
+</div>
+<!-- Footer CTA -->
+<div class="rounded-3xl bg-primary p-12 flex flex-col items-center text-center gap-6 mb-20">
+<h2 class="text-background-dark text-4xl font-black max-w-xl">Still not sure which plan is right for you?</h2>
+<p class="text-background-dark/80 font-medium max-w-lg">Talk to our fitness consultants for a personalized recommendation based on your health goals.</p>
+<div class="flex gap-4">
+<button class="bg-background-dark text-primary px-8 py-3 rounded-full font-bold hover:scale-105 transition-transform">Call an Expert</button>
+<button class="bg-background-dark/10 text-background-dark border-2 border-background-dark/20 px-8 py-3 rounded-full font-bold hover:bg-background-dark/20 transition-colors">Find a Center</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark py-12 px-6 md:px-20">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="size-6 bg-primary rounded flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">exercise</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Fuzzylogy</h2>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">Modern lifestyle fitness designed for high-energy results and sustainable wellness.</p>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold mb-4">Quick Links</h4>
+<ul class="text-slate-500 text-sm flex flex-col gap-2">
+<li><a class="hover:text-primary transition-colors" href="#">Home Workouts</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gym Membership</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Mindfulness</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Healthy Food</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold mb-4">Support</h4>
+<ul class="text-slate-500 text-sm flex flex-col gap-2">
+<li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold mb-4">Follow Us</h4>
+<div class="flex gap-4">
+<div class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-background-dark cursor-pointer transition-all">
+<span class="material-symbols-outlined text-lg">brand_awareness</span>
+</div>
+<div class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-background-dark cursor-pointer transition-all">
+<span class="material-symbols-outlined text-lg">language</span>
+</div>
+<div class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-background-dark cursor-pointer transition-all">
+<span class="material-symbols-outlined text-lg">videocam</span>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 text-center">
+<p class="text-slate-400 text-xs">© 2024 Fuzzylogy Gym. All rights reserved. Your fitness, our passion.</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
